@@ -234,7 +234,7 @@ test("老師可看單題結果、個別留言，學生結束後可看自己的�
   }
 });
 
-test("踢除、連線檢查與全員答完倒數不受斷線誤判影響", async (t) => {
+test("換題、踢除、連線檢查與全員答完倒數", async (t) => {
   const testUrl = "http://127.0.0.1:3138";
   const server = spawn(process.execPath, ["server/index.js"], {
     cwd: process.cwd(),
@@ -264,8 +264,8 @@ test("踢除、連線檢查與全員答完倒數不受斷線誤判影響", async
   const b = await connect();
   const { quizzes } = await (await fetch(`${testUrl}/api/quizzes`)).json();
   let credentials;
-  const create = async () => {
-    const created = await emitAck(host, "host:createRoom", { quizId: quizzes[0].id, questionCount: 2 });
+  const create = async (questionCount = 2) => {
+    const created = await emitAck(host, "host:createRoom", { quizId: quizzes[0].id, questionCount });
     credentials = { roomCode: created.roomCode, hostToken: created.hostToken };
     return created;
   };
@@ -273,6 +273,34 @@ test("踢除、連線檢查與全員答完倒數不受斷線誤判影響", async
   const snapshot = async () => (await emitAck(host, "host:resume", credentials)).snapshot;
   const answer = (socket, studentId) => emitAck(socket, "student:answer", { roomCode: credentials.roomCode, studentId, selectedIndex: 0 });
   const pause = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+  await t.test("連按下一題只前進一題，舊請求延遲到下一次揭曉也不會跳題", async () => {
+    await create(3);
+    await join(a, "甲");
+    const next = (expectedQuestionIndex) => emitAck(host, "host:nextQuestion", { ...credentials, expectedQuestionIndex });
+    await emitAck(host, "host:startGame", credentials);
+    await emitAck(host, "host:closeQuestion", credentials);
+
+    const replies = await Promise.all([next(0), next(0)]);
+    assert.equal((await snapshot()).currentQuestionIndex, 1, "從第 1 題連按兩次應停在第 2 題");
+    assert.equal(replies.filter((reply) => reply.ok).length, 1);
+    assert.equal((await next(1)).ok, false, "第 2 題作答期間不能換題");
+
+    await emitAck(host, "host:closeQuestion", credentials);
+    const stale = await next(0);
+    assert.equal(stale.ok, false);
+    const secondResults = await snapshot();
+    assert.equal(secondResults.currentQuestionIndex, 1);
+    assert.equal(secondResults.status, "results", "延遲的第 1 題請求不可關閉第 2 題的結果");
+
+    assert.equal((await next(1)).ok, true);
+    const third = await snapshot();
+    assert.equal(third.currentQuestionIndex, 2);
+    assert.equal(third.status, "question");
+    await emitAck(host, "host:closeQuestion", credentials);
+    assert.equal((await next(2)).ok, false, "最後一題仍須由老師結束遊戲");
+    assert.equal((await snapshot()).status, "results");
+  });
 
   await t.test("連按加入沿用帳號；離線未答者不觸發提前倒數", async () => {
     await create();

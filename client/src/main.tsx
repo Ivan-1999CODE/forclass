@@ -470,7 +470,6 @@ function HostPage() {
   const lanJoinUrls = snapshot && networkInfo && isLocalOrigin ? networkInfo.lan.map((url) => `${url}/join?room=${snapshot.roomCode}`) : [];
   const primaryJoinUrl = lanJoinUrls[0] || joinUrl;
   const displayUrl = snapshot ? `${window.location.origin}/display/${snapshot.roomCode}` : "";
-  const isLastQuestion = snapshot ? snapshot.currentQuestionIndex >= snapshot.quiz.questionCount - 1 : false;
 
   if (!authReady) {
     return (
@@ -612,12 +611,11 @@ function HostPage() {
           <div className="panel">
             <h2>遊戲控制</h2>
             <GameStatus snapshot={snapshot} />
-            <div className="actions">
-              <button onClick={() => hostAction("host:startGame")} disabled={snapshot.status !== "waiting"}>開始遊戲</button>
-              <button className="secondary" onClick={() => hostAction("host:closeQuestion")} disabled={snapshot.status !== "question"}>提前公布答案</button>
-              <button onClick={() => hostAction("host:nextQuestion")} disabled={snapshot.status !== "results" || isLastQuestion}>下一題</button>
-              <button className="danger" onClick={() => hostAction("host:endGame")} disabled={snapshot.status === "finished"}>結束遊戲</button>
-            </div>
+            <HostGameActions
+              key={`${snapshot.roomCode}-${snapshot.currentQuestionIndex}`}
+              snapshot={snapshot}
+              hostAction={hostAction}
+            />
             <p className="hint">每題會依題目設定自動倒數，時間到自動公布答案。非最後一題時按「下一題」，最後一題請按「結束遊戲」。</p>
             <p className="hint">成績會自動保存到 Supabase，可在下方「歷史場次」查看紀錄並建立錯題重練。</p>
           </div>
@@ -693,6 +691,45 @@ function HostPage() {
         </div>
       </section>
     </main>
+  );
+}
+
+function HostGameActions({ snapshot, hostAction }: { snapshot: Snapshot; hostAction: (eventName: string) => void }) {
+  const [advancing, setAdvancing] = useState(false);
+  const [errorMessage, setErrorMessage] = useState("");
+  const isLastQuestion = snapshot.currentQuestionIndex >= snapshot.quiz.questionCount - 1;
+  const canAdvance = snapshot.status === "results" && !isLastQuestion && !advancing;
+
+  const nextQuestion = () => {
+    if (!canAdvance || !snapshot.hostToken) return;
+    if (!socket.connected) {
+      setErrorMessage("連線中斷，請等重新連線後再按「下一題」。");
+      return;
+    }
+    setErrorMessage("");
+    setAdvancing(true);
+    socket.timeout(5000).emit("host:nextQuestion", {
+      roomCode: snapshot.roomCode,
+      hostToken: snapshot.hostToken,
+      expectedQuestionIndex: snapshot.currentQuestionIndex
+    }, (error: Error | null, reply?: SocketReply) => {
+      setAdvancing(false);
+      if (error || !reply?.ok) {
+        setErrorMessage(reply?.error || "換題尚未確認，請檢查連線後再試一次。");
+      }
+    });
+  };
+
+  return (
+    <>
+      <div className="actions">
+        <button onClick={() => hostAction("host:startGame")} disabled={snapshot.status !== "waiting"}>開始遊戲</button>
+        <button className="secondary" onClick={() => hostAction("host:closeQuestion")} disabled={snapshot.status !== "question"}>提前公布答案</button>
+        <button onClick={nextQuestion} disabled={!canAdvance}>{advancing ? "換題中…" : "下一題"}</button>
+        <button className="danger" onClick={() => hostAction("host:endGame")} disabled={snapshot.status === "finished"}>結束遊戲</button>
+      </div>
+      {errorMessage && snapshot.status === "results" && <p className="notice error" role="status">{errorMessage}</p>}
+    </>
   );
 }
 

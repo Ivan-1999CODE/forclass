@@ -226,16 +226,19 @@ io.on("connection", (socket) => {
     callback?.({ ok: true });
   });
 
-  socket.on("host:nextQuestion", ({ roomCode, hostToken }, callback) => {
+  socket.on("host:nextQuestion", ({ roomCode, hostToken, expectedQuestionIndex }, callback) => {
     const room = getAuthorizedRoom(roomCode, hostToken);
-    attachHostSocket(room, socket);
     if (!room) return callback?.({ ok: false, error: "老師權限無效。" });
+    if (room.status !== "results" || (expectedQuestionIndex !== undefined && expectedQuestionIndex !== room.currentQuestionIndex)) {
+      socket.emit("host:update", buildHostSnapshot(room));
+      return callback?.({ ok: false, error: "題目狀態已更新，請依目前畫面操作。" });
+    }
     const nextIndex = room.currentQuestionIndex + 1;
     if (nextIndex >= room.quiz.questions.length) {
       return callback?.({ ok: false, error: "已經是最後一題，請按「結束遊戲」。" });
-    } else {
-      startQuestion(room, nextIndex);
     }
+    attachHostSocket(room, socket);
+    startQuestion(room, nextIndex);
     callback?.({ ok: true });
   });
 
