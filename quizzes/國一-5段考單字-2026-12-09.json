@@ -1,0 +1,358 @@
+{
+  "id": "國一-5段考單字-2026-12-09",
+  "title": "國一-5段考單字",
+  "date": "2026-12-09",
+  "defaultTimeLimitSec": 20,
+  "questions": [
+    {
+      "prompt": "「星期」的英文是？",
+      "options": [
+        "weekend",
+        "day",
+        "week",
+        "month"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Monday 的中文是？",
+      "options": [
+        "星期一",
+        "星期三",
+        "星期五",
+        "星期日"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "「星期二」的英文是？",
+      "options": [
+        "Thursday",
+        "Wednesday",
+        "Saturday",
+        "Tuesday"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "Wednesday 的中文是？",
+      "options": [
+        "星期二",
+        "星期三",
+        "星期四",
+        "星期六"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "「籃球」的英文是？",
+      "options": [
+        "baseball",
+        "volleyball",
+        "basketball",
+        "soccer"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "Thursday 的中文是？",
+      "options": [
+        "星期一",
+        "星期四",
+        "星期二",
+        "星期五"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "「星期五」的英文是？",
+      "options": [
+        "Friday",
+        "Thursday",
+        "Saturday",
+        "Monday"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "Saturday 的中文是？",
+      "options": [
+        "星期日",
+        "星期三",
+        "星期五",
+        "星期六"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "「生日」的英文是？",
+      "options": [
+        "birthday",
+        "weekend",
+        "holiday",
+        "party"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "party 的中文是？",
+      "options": [
+        "會議",
+        "派對",
+        "生日",
+        "晚餐"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "「星期日」的英文是？",
+      "options": [
+        "Saturday",
+        "Monday",
+        "Thursday",
+        "Sunday"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "day 的中文是？",
+      "options": [
+        "星期",
+        "週末",
+        "日",
+        "中午"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "「週末」的英文是？",
+      "options": [
+        "week",
+        "weekend",
+        "weekday",
+        "day"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "noon 的中文是？",
+      "options": [
+        "午夜",
+        "凌晨",
+        "傍晚",
+        "中午"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "「醒來」的英文是？",
+      "options": [
+        "wake up",
+        "look for",
+        "stand up",
+        "sit down"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "look for 的中文是？",
+      "options": [
+        "醒來",
+        "站起來",
+        "尋找",
+        "查看"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "「快一點。」的英文是？",
+      "options": [
+        "Wake up.",
+        "Sit down.",
+        "Hurry up.",
+        "Watch out."
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "by the way 的中文是？",
+      "options": [
+        "同時",
+        "順帶一提",
+        "例如",
+        "總而言之"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "「參加；加入」的英文是？",
+      "options": [
+        "join",
+        "rise",
+        "prepare",
+        "say"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "group 的中文是？",
+      "options": [
+        "派對",
+        "會議",
+        "城市",
+        "團體"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "「談話」的英文是？",
+      "options": [
+        "join",
+        "chat",
+        "listen",
+        "prepare"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "tonight 的中文是？",
+      "options": [
+        "中午",
+        "昨晚",
+        "今晚",
+        "明晚"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "「會議」的英文是？",
+      "options": [
+        "party",
+        "dinner",
+        "group",
+        "meeting"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "p.m. 的中文是？",
+      "options": [
+        "下午；晚上",
+        "上午；凌晨",
+        "午夜",
+        "清晨"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "「生活」的英文是？",
+      "options": [
+        "day",
+        "weekend",
+        "city",
+        "life"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "prepare 的中文是？",
+      "options": [
+        "參加；加入",
+        "尋找",
+        "準備",
+        "談話"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "「……點鐘」的英文是？",
+      "options": [
+        "o'clock",
+        "a.m.",
+        "p.m.",
+        "noon"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "everyone 的中文是？",
+      "options": [
+        "有些人",
+        "每個人；各位",
+        "沒有人",
+        "某個人"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "「上午；凌晨」的英文是？",
+      "options": [
+        "p.m.",
+        "noon",
+        "a.m.",
+        "o'clock"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "city 的中文是？",
+      "options": [
+        "村莊",
+        "街道",
+        "國家",
+        "城市"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "「說」的英文是？",
+      "options": [
+        "listen",
+        "say",
+        "join",
+        "prepare"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "sun 的中文是？",
+      "options": [
+        "太陽",
+        "月亮",
+        "天空",
+        "雲朵"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "「上升」的英文是？",
+      "options": [
+        "shine",
+        "rise",
+        "fall",
+        "join"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "shine 的中文是？",
+      "options": [
+        "照耀；發光",
+        "上升",
+        "落下",
+        "變暗"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "「晚餐」的英文是？",
+      "options": [
+        "breakfast",
+        "lunch",
+        "dinner",
+        "snack"
+      ],
+      "answerIndex": 2
+    }
+  ]
+}

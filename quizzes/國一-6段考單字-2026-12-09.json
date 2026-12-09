@@ -1,0 +1,368 @@
+{
+  "id": "國一-6段考單字-2026-12-09",
+  "title": "國一-6段考單字",
+  "date": "2026-12-09",
+  "defaultTimeLimitSec": 20,
+  "questions": [
+    {
+      "prompt": "「大門」的英文是？",
+      "options": [
+        "fence",
+        "gate",
+        "wall",
+        "building"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "sports field 的中文是？",
+      "options": [
+        "籃球場",
+        "體育館",
+        "圖書館",
+        "運動場、操場"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "「籃球場」的英文是？",
+      "options": [
+        "basketball court",
+        "sports field",
+        "gym",
+        "playground"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "restroom 的中文是？",
+      "options": [
+        "圖書館",
+        "餐廳",
+        "廁所",
+        "體育館"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "「圖書館」的英文是？",
+      "options": [
+        "restroom",
+        "gym",
+        "library",
+        "classroom"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "playground 的中文是？",
+      "options": [
+        "遊樂場",
+        "花園",
+        "籃球場",
+        "圖書館"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "「鞦韆」的英文是？",
+      "options": [
+        "slide",
+        "swing",
+        "seesaw",
+        "basket"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "slide 的中文是？",
+      "options": [
+        "鞦韆",
+        "蹺蹺板",
+        "籃子",
+        "滑梯"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "「花園」的英文是？",
+      "options": [
+        "playground",
+        "garden",
+        "library",
+        "building"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "seesaw 的中文是？",
+      "options": [
+        "蹺蹺板",
+        "架子",
+        "鞦韆",
+        "滑梯"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "「籃子」的英文是？",
+      "options": [
+        "shelf",
+        "box",
+        "basket",
+        "bag"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "rest 的中文是？",
+      "options": [
+        "放置",
+        "擔心",
+        "鍛鍊身體",
+        "休息"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "「帶……參觀」的英文是？",
+      "options": [
+        "show ... around",
+        "look for",
+        "work out",
+        "find one's feet"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "building 的中文是？",
+      "options": [
+        "大門",
+        "運動場、操場",
+        "建築物",
+        "花園"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "「體育館」的英文是？",
+      "options": [
+        "sports field",
+        "basketball court",
+        "library",
+        "gym"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "work out 的中文是？",
+      "options": [
+        "擔心",
+        "鍛鍊身體",
+        "休息",
+        "帶……參觀"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "「放學後」的英文是？",
+      "options": [
+        "before school",
+        "at school",
+        "after dinner",
+        "after school"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "large 的中文是？",
+      "options": [
+        "大的、大量的",
+        "飢餓的",
+        "友善的",
+        "小的、少量的"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "「同班同學」的英文是？",
+      "options": [
+        "teacher",
+        "classmate",
+        "student",
+        "class"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "put 的中文是？",
+      "options": [
+        "找到、發現",
+        "穿、戴",
+        "放置",
+        "擔心"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "「架子」的英文是？",
+      "options": [
+        "basket",
+        "shelf",
+        "door",
+        "desk"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "outside 的中文是？",
+      "options": [
+        "在……裡面、在室內",
+        "在……上面",
+        "在……外面、在室外",
+        "在……下面"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "「擔心」的英文是？",
+      "options": [
+        "worry",
+        "think",
+        "rest",
+        "find"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "wear 的中文是？",
+      "options": [
+        "放置",
+        "脫、摘",
+        "休息",
+        "穿、戴"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "「仍然」的英文是？",
+      "options": [
+        "however",
+        "already",
+        "still",
+        "outside"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "find 的中文是？",
+      "options": [
+        "擔心",
+        "找到、發現",
+        "放置",
+        "休息"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "「腳（foot 的複數）」的英文是？",
+      "options": [
+        "foot",
+        "hands",
+        "eyes",
+        "feet"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "hungry 的中文是？",
+      "options": [
+        "飢餓的",
+        "大的、大量的",
+        "友善的",
+        "口渴的"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "「三明治」的英文是？",
+      "options": [
+        "sandwich",
+        "bread",
+        "salad",
+        "pizza"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "find one's feet 的中文是？",
+      "options": [
+        "鍛鍊身體",
+        "帶……參觀",
+        "找出答案",
+        "適應新環境"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "「意思、意義」的英文是？",
+      "options": [
+        "answer",
+        "meaning",
+        "question",
+        "thing"
+      ],
+      "answerIndex": 1
+    },
+    {
+      "prompt": "think 的中文是？",
+      "options": [
+        "找到、發現",
+        "擔心",
+        "想起、思考、認為",
+        "談話"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "「許多的」的英文是？",
+      "options": [
+        "a lot of",
+        "a little",
+        "a few",
+        "a pair of"
+      ],
+      "answerIndex": 0
+    },
+    {
+      "prompt": "thing 的中文是？",
+      "options": [
+        "意思、意義",
+        "架子",
+        "團體",
+        "事、物"
+      ],
+      "answerIndex": 3
+    },
+    {
+      "prompt": "「然而」的英文是？",
+      "options": [
+        "also",
+        "finally",
+        "however",
+        "then"
+      ],
+      "answerIndex": 2
+    },
+    {
+      "prompt": "friendly 的中文是？",
+      "options": [
+        "飢餓的",
+        "友善的",
+        "大的、大量的",
+        "安靜的"
+      ],
+      "answerIndex": 1
+    }
+  ]
+}
